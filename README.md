@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-- 🎓 First-year college student<br>- 💻 Learning programming and software development<br>- 🎮 Interested in gaming and game development<br>- 🎬 Video editing enthusiast<br>- 🚀 Currently building projects and improving every day
+- 🎓 Second-year college student<br>- 💻 Learning programming and software development<br>- 🎮 Interested in gaming and game development<br>- 🎬 Video editing enthusiast<br>- 🚀 Currently building projects and improving every day
 
 
 ## 🌐 Socials:
