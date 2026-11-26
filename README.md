@@ -3,6 +3,10 @@
 - 🎓 Second-year college student<br>- 💻 Learning programming and software development<br>- 🎮 Interested in gaming and game development<br>- 🎬 Video editing enthusiast<br>- 🚀 Currently building projects and improving every day
 
 
+[![Support my work via Razorpay](https://img.shields.io/badge/Support%20my%20work-242529?style=for-the-badge&logo=razorpay&logoColor=white)](https://macdeck.fun/)
+
+Choose **Support** on the MacDeck site to make a one-time contribution in an amount you choose.
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jatin-kumar-1b13503a2/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jatin.bhaskar046@gmail.com) 
 
